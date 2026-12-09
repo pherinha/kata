@@ -1,0 +1,3 @@
+{ "sticker": { "width": 512, "height": 512, "maxBytes": 100000, "format": "image/webp" },
+  "tray": { "width": 96, "height": 96, "maxBytes": 50000 },
+  "pack": { "minStickers": 3, "maxStickers": 30 }, "emojisPerSticker": { "max": 3 } }

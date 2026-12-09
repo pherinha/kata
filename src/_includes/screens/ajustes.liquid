@@ -1,0 +1,20 @@
+<section class="view" id="ajustes" aria-labelledby="h-aj" hidden>
+  <header class="bar-top">
+    <a class="ib" href="#home" aria-label="Voltar aos relicários"><svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M19 12H5M11 6l-6 6 6 6"/></svg></a>
+    <h2 id="h-aj" class="brand">Ajustes</h2>
+  </header>
+  <div class="scroll">
+    <fieldset class="set"><legend class="lbl">Tema</legend>
+      <div class="seg">
+        <label><input type="radio" name="theme" value="auto"><span>Automático</span></label>
+        <label><input type="radio" name="theme" value="light"><span>Claro</span></label>
+        <label><input type="radio" name="theme" value="dark"><span>Escuro</span></label>
+      </div>
+      <p class="meta" style="margin:8px 0 0">Automático segue o tema do aparelho.</p>
+    </fieldset>
+    <div class="set"><label class="row-sw"><span>Vibração ao cravar e ao adicionar</span><input type="checkbox" id="hapt"></label></div>
+    <div class="set"><h3 class="lbl">Armazenamento</h3><p class="meta" id="stor" style="margin:0 0 10px"></p>
+      <button class="btn ghost" id="clearDraft" type="button">Apagar rascunho do editor</button></div>
+    <div class="set"><h3 class="lbl">Sobre</h3><p class="meta" style="margin:0">Kata {{ app.version }}. Do grego κατάπηγμα: aquilo que foi cravado no lugar. Funciona offline; seus relicários ficam só neste aparelho.</p></div>
+  </div>
+</section>

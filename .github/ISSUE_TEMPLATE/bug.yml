@@ -1,0 +1,58 @@
+name: Relatar um bug
+description: Algo não funciona como esperado
+labels: [bug]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Obrigado por relatar! Quanto mais detalhes, mais rápido conseguimos corrigir.
+        **Vulnerabilidades de segurança não devem ser relatadas aqui.** Veja o SECURITY.md.
+  - type: dropdown
+    id: onde
+    attributes:
+      label: Onde aconteceu?
+      options:
+        - App Android
+        - Versão web
+    validations:
+      required: true
+  - type: textarea
+    id: o-que-aconteceu
+    attributes:
+      label: O que aconteceu
+      description: E o que você esperava que acontecesse.
+    validations:
+      required: true
+  - type: textarea
+    id: passos
+    attributes:
+      label: Passos para reproduzir
+      placeholder: |
+        1. Abri o editor
+        2. Escolhi uma foto
+        3. ...
+    validations:
+      required: true
+  - type: input
+    id: versao
+    attributes:
+      label: Versão do Kata
+      description: Em Ajustes, na seção Sobre.
+      placeholder: "0.9.1"
+  - type: input
+    id: aparelho
+    attributes:
+      label: Aparelho e sistema (ou navegador)
+      placeholder: "Pixel 8, Android 15  |  Chrome 130 no Windows"
+  - type: input
+    id: whatsapp
+    attributes:
+      label: Versão do WhatsApp
+      description: Só se o problema envolver adicionar ao WhatsApp.
+  - type: textarea
+    id: log
+    attributes:
+      label: Log ou capturas de tela
+      description: |
+        Em problemas com o WhatsApp, rode `adb logcat | grep -i -E "sticker|whatsapp"` e cole as linhas.
+      render: shell

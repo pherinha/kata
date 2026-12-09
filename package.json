@@ -1,0 +1,37 @@
+{
+  "name": "katapegma",
+  "version": "0.9.1",
+  "description": "Editor de figurinhas que roda no aparelho e leva relicários ao WhatsApp. Sem conta, sem servidor.",
+  "license": "MIT",
+  "private": true,
+  "type": "module",
+  "engines": {
+    "node": ">=22"
+  },
+  "scripts": {
+    "fonts": "node scripts/build-fonts.mjs",
+    "check": "node scripts/contrast.mjs",
+    "dev": "npm run fonts && eleventy --serve",
+    "build": "npm run fonts && npm run check && npm test && eleventy",
+    "test": "node --test",
+    "cap:sync": "npm run build && cap sync android",
+    "android": "npm run cap:sync && cap open android"
+  },
+  "devDependencies": {
+    "@11ty/eleventy": "^3.0.0",
+    "@capacitor/assets": "^4.0.0",
+    "@capacitor/cli": "^8.6.3",
+    "@fontsource/eb-garamond": "^5.1.0",
+    "@fontsource/figtree": "^5.1.0",
+    "esbuild": "^0.24.0"
+  },
+  "dependencies": {
+    "@capacitor/android": "^8.6.3",
+    "@capacitor/app": "^8.1.2",
+    "@capacitor/core": "^8.6.3",
+    "@capacitor/filesystem": "^8.1.6",
+    "@capacitor/haptics": "^8.0.2",
+    "idb-keyval": "^6.2.1",
+    "konva": "^9.3.0"
+  }
+}

@@ -1,0 +1,23 @@
+<div class="scrim" id="scrim" hidden></div>
+<div class="sheet" id="sheet" role="dialog" aria-modal="true" aria-labelledby="sh-t" tabindex="-1" hidden>
+  <div class="grab"></div>
+  <h2 id="sh-t">Comprimindo…</h2>
+  <div class="row">
+    <div class="prev"><img id="prev" alt="Prévia da figurinha" width="104" height="104" hidden></div>
+    <ul class="rules" id="rules">
+      <li data-k="dim"><span class="ic"></span><span class="k">Dimensão</span><span class="v">…</span></li>
+      <li data-k="fmt"><span class="ic"></span><span class="k">Formato</span><span class="v">…</span></li>
+      <li data-k="kb"><span class="ic"></span><span class="k">Tamanho</span><span class="v">…</span></li>
+    </ul>
+  </div>
+  <p id="msg" role="status" aria-live="polite"></p>
+  <div class="fields" id="fields" hidden>
+    <label class="lbl" for="emoji">Emoji da figurinha (1 a 3)</label><input id="emoji" class="inp" value="🙂" maxlength="16" autocomplete="off">
+    <label class="lbl" for="dest">Cravar em</label><select id="dest" class="inp"></select>
+    <input id="newname" class="inp" placeholder="Nome do novo relicário" maxlength="40" autocomplete="off" aria-label="Nome do novo relicário" hidden>
+    <p id="ferr" class="ferr" role="alert"></p>
+  </div>
+  <div class="meter" aria-hidden="true"><i id="bar"></i></div>
+  <div class="acts"><button class="btn pink" id="go" disabled>Cravar e baixar .webp</button><button class="btn ghost" id="back">Voltar ao corte</button></div>
+</div>
+<div class="toast" id="toast" role="status"></div>

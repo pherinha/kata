@@ -1,0 +1,1 @@
+export const memoryAdapter = () => { const m = new Map(); return { get: async (k) => m.get(k), set: async (k, v) => void m.set(k, v), del: async (k) => void m.delete(k), keys: async (p) => [...m.keys()].filter((k) => k.startsWith(p)) }; };

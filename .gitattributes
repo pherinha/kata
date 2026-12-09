@@ -1,0 +1,11 @@
+* text=auto eol=lf
+
+# Scripts do Gradle: gradlew precisa de LF; gradlew.bat, de CRLF
+gradlew text eol=lf
+*.bat text eol=crlf
+
+# Binários
+*.png binary
+*.webp binary
+*.woff2 binary
+*.jar binary

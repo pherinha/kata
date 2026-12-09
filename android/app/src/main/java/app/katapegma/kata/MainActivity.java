@@ -1,0 +1,13 @@
+package app.katapegma.kata;
+
+import android.os.Bundle;
+
+import com.getcapacitor.BridgeActivity;
+
+public class MainActivity extends BridgeActivity {
+    @Override
+    public void onCreate(Bundle savedInstanceState) {
+        registerPlugin(KataStickersPlugin.class); // plugin local: precisa vir antes do super.onCreate
+        super.onCreate(savedInstanceState);
+    }
+}

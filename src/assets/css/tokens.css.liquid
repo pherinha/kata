@@ -1,0 +1,8 @@
+---
+permalink: /assets/css/tokens.css
+eleventyExcludeFromCollections: true
+---
+/* Gerado de src/_data/tokens.json. Automático segue o aparelho; data-theme força claro ou escuro. */
+:root{color-scheme:light;{% for c in tokens.light %}--{{ c[0] }}:{{ c[1] }};{% endfor %}}
+:root[data-theme="dark"]{color-scheme:dark;{% for c in tokens.dark %}--{{ c[0] }}:{{ c[1] }};{% endfor %}}
+@media (prefers-color-scheme:dark){:root:not([data-theme="light"]){color-scheme:dark;{% for c in tokens.dark %}--{{ c[0] }}:{{ c[1] }};{% endfor %}}}

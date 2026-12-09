@@ -1,0 +1,101 @@
+/* Componentes e telas */
+.bar-top{display:flex;align-items:center;justify-content:space-between;min-height:60px;margin:0 16px;padding:0 0 0 4px;flex:none;border-bottom:3px double var(--ink)}
+.brand{font:italic 400 28px "EB Garamond",Georgia,serif;color:var(--ink)}
+.ib{width:48px;height:48px;display:grid;place-items:center;background:none;border:0;border-radius:6px;color:var(--ink)}
+.ib:active,.tool:active{background:var(--page)}
+.btn{min-height:48px;padding:0 22px;border:0;border-radius:6px;font-weight:600}.btn:active{transform:translateY(1px);filter:brightness(1.25)}
+.btn:disabled{opacity:.4;cursor:not-allowed}
+.pink{background:var(--vinho);color:var(--paper)}.silver{background:none;border:1.5px solid var(--ink);color:var(--ink)}
+.ghost{background:none;border:1.5px solid var(--fio);color:var(--ink)}
+.scroll{flex:1;overflow-y:auto;overscroll-behavior:contain;padding:28px 20px 112px}
+h1,h2{margin:0;font-weight:400}
+h1{font:500 46px/1.02 "EB Garamond",serif;letter-spacing:-.015em}.sub{margin:10px 0 34px;color:var(--mut);font-size:19px;font-style:italic}
+.hero,.nicho,.falta{position:relative}
+.hero{padding:22px 18px 18px 38px;border-radius:6px;background:var(--page);border:1px solid var(--ink);box-shadow:inset 0 0 0 5px var(--page),inset 0 0 0 6px var(--ink)}
+.hero::after,.nicho::after{content:"";position:absolute;left:-1px;top:-1px;bottom:-1px;width:14px;background:var(--vinho);border-radius:6px 0 0 6px}
+.hero::before,.nicho::before{content:"";position:absolute;top:-1px;right:22px;width:18px;height:40px;background:var(--vinho);clip-path:polygon(0 0,100% 0,100% 100%,50% 80%,0 100%);z-index:2}
+.thumbs{display:flex;gap:8px}.thumb{flex:1;aspect-ratio:1;border-radius:8px;background:var(--tint1);display:grid;place-items:center}
+.thumb:nth-child(3n+2){background:var(--tint2)}.thumb:nth-child(3n+3){background:var(--tint3)}.thumb svg{width:62%;height:62%}
+.name{font:italic 500 32px/1.1 "EB Garamond",serif;margin:18px 0 2px}.meta{color:var(--mut);font-size:18px;margin:0 0 18px}
+.hero .btn{width:100%}
+.grid{display:grid;grid-template-columns:1fr 1fr;gap:16px 14px;margin-top:30px}
+.grid::before{content:"❦";content:"❦" / "";grid-column:1/-1;text-align:center;font-size:22px;line-height:1;color:var(--vinho);margin-bottom:6px}
+.tile{display:block;width:100%;text-align:left;border:1px solid var(--ink);padding:14px 14px 14px 28px;background:var(--page);color:var(--ink);border-radius:6px;font-family:"EB Garamond",serif}
+.nicho::after{width:10px}.nicho::before{right:14px;width:14px;height:32px}
+.falta{background:none;border:1.5px dashed var(--fio);padding-left:14px}
+.mini{display:grid;grid-template-columns:1fr 1fr;gap:6px;margin-bottom:10px}.mini .thumb{border-radius:6px}
+.tile .name{font-size:24px;margin:0}.tile .meta{margin:2px 0 0;font-size:16px}.tile:active{background:var(--tint1)}
+.fab{position:absolute;right:16px;bottom:16px;display:flex;align-items:center;gap:8px;min-height:56px;padding:0 24px 0 18px;box-shadow:0 0 0 3px var(--paper)}
+.stage{width:min(calc(100% - 44px),max(240px,calc(100dvh - 390px)));aspect-ratio:1;margin:16px auto 0;touch-action:none;background:var(--paper);flex:none;outline:1px solid var(--ink);box-shadow:0 0 0 7px var(--paper),0 0 0 8px var(--ink)}
+.stage svg{display:block;width:100%;height:100%;touch-action:none}.stage svg:focus-visible{outline-offset:-3px}
+#veil{transition:opacity .45s}.pin{transform-box:fill-box;transform-origin:center}
+.pulse{animation:pulse .28s ease-out}@keyframes pulse{from{transform:scale(1.05)}to{transform:scale(1)}}
+.ctl{padding:26px 20px 0;flex:none}.lbl{font-size:14px;color:var(--mut);display:block;margin-bottom:6px;font-weight:500}
+.seg{display:flex;gap:6px}.seg label{flex:1}.seg input{position:absolute;opacity:0;width:1px;height:1px}
+.seg span{display:grid;place-items:center;min-height:48px;border-radius:6px;border:1.5px solid var(--fio);font-weight:600}
+.seg input:checked+span{background:var(--ink);border-color:var(--ink);color:var(--paper)}
+.seg input:focus-visible+span{outline:2px solid var(--ink);outline-offset:3px}
+input[type=range]{width:100%;min-height:48px;accent-color:var(--ink);margin:0}
+.dock{display:flex;justify-content:space-around;padding:8px 8px 12px;margin-top:auto;border-top:3px double var(--ink);flex:none}
+.tool{display:grid;justify-items:center;gap:2px;min-width:72px;min-height:56px;padding:6px 8px;background:none;border:0;border-radius:6px;font-size:13px;font-weight:500;color:var(--mut)}
+.tool[aria-pressed=true]{color:var(--ink);background:var(--page)}
+.scrim{position:fixed;inset:0;z-index:5;background:rgba(20,17,15,.55)}
+.sheet{position:fixed;left:0;right:0;bottom:0;z-index:6;max-width:480px;margin:0 auto;background:var(--paper);color:var(--ink);border-radius:14px 14px 0 0;border-top:3px double var(--ink);
+padding:10px 20px calc(20px + env(safe-area-inset-bottom,0px));transform:translateY(100%);transition:transform .22s ease-out}
+.sheet.open{transform:none}.sheet[hidden],.scrim[hidden]{display:none}
+.grab{width:40px;height:4px;border-radius:2px;background:var(--fio);margin:0 auto 14px}
+.sheet h2{font:italic 500 32px "EB Garamond",serif;margin-bottom:14px}
+.row{display:flex;gap:16px;align-items:center}.prev{width:104px;height:104px;flex:none;overflow:hidden;background:var(--paper);outline:1px solid var(--ink);outline-offset:3px;margin:3px}
+.rules{list-style:none;margin:0;padding:0;flex:1;display:grid;gap:8px;font-size:15px}
+.rules li{display:flex;align-items:center;gap:8px}.rules .v{margin-left:auto;font-weight:600}.rules .k{color:var(--mut)}
+.ic{width:20px;height:20px;flex:none}.ok{color:var(--ok)}.fail{color:var(--bad)}.pend{color:var(--mut)}
+#msg{min-height:48px;margin:14px 0 8px;font-size:18px}
+.meter{height:4px;background:var(--page);margin-bottom:16px}.meter i{display:block;height:100%;width:0;background:var(--ink);transition:width .3s}
+.acts{display:grid;gap:8px}
+.toast{position:fixed;left:50%;bottom:calc(100px + env(safe-area-inset-bottom,0px));z-index:9;transform:translate(-50%,8px);opacity:0;pointer-events:none;
+background:var(--ink);color:var(--paper);padding:12px 18px;border-radius:6px;font-weight:500;max-width:calc(100% - 32px);transition:.2s}
+.toast.on{opacity:1;transform:translate(-50%,0)}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation-duration:.01ms!important;transition-duration:.01ms!important}}
+.view:focus{outline:none}
+
+.stage{position:relative}.stage canvas{display:block}
+#stagehost{width:100%;height:100%;touch-action:none}#stagehost:focus-visible{outline-offset:-3px}
+.empty{position:absolute;inset:0;display:grid;place-content:center;justify-items:center;gap:14px;padding:24px;text-align:center;font-style:italic;color:var(--mut)}.empty[hidden]{display:none}
+.empty p{margin:0}.prev img{display:block;width:100%;height:100%;object-fit:contain}.prev img[hidden]{display:none}
+.dock .tool{min-width:56px}.tool:disabled{opacity:.4;cursor:not-allowed}
+
+/* 3A: relicários, formulários, diálogos */
+.hero:not(.done)::before,.hero:not(.done)::after{display:none}.hero:not(.done){padding-left:18px}
+a.cover{display:block;color:inherit;text-decoration:none}a.tile{text-decoration:none}
+.thumb img{width:100%;height:100%;object-fit:contain;border-radius:inherit}.thumb:empty{background:none;border:1.5px dashed var(--fio)}
+.vazio{padding:28px 0;text-align:center}.vazio p{margin:0 0 18px;font-style:italic;color:var(--mut)}
+.bar-top h2.brand{flex:1;min-width:0;margin:0 4px;overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
+.stickers{list-style:none;margin:20px 0 0;padding:0;display:grid;grid-template-columns:repeat(4,1fr);gap:8px}
+.cell{position:relative;display:grid;place-items:center;width:100%;aspect-ratio:1;padding:0;border:1px solid var(--fio);border-radius:8px;background:var(--tint1);overflow:hidden;color:var(--ink);text-decoration:none;font:600 14px Figtree,sans-serif}
+.cell img{width:100%;height:100%;object-fit:contain}.cell.add{background:none;border:1.5px dashed var(--fio)}
+.badge{position:absolute;left:4px;bottom:4px;padding:2px 6px;border-radius:4px;background:var(--ink);color:var(--paper);font:600 12px Figtree,sans-serif}
+.rel-foot{display:flex;gap:8px;padding:12px 20px calc(12px + env(safe-area-inset-bottom,0px));border-top:3px double var(--ink);flex:none}.rel-foot .btn{flex:1;padding:0 12px}
+.rel-foot .btn:disabled{opacity:.4}
+.inp{width:100%;min-height:48px;padding:0 12px;border:1.5px solid var(--fio);border-radius:6px;background:var(--paper);color:var(--ink);font:500 16px Figtree,sans-serif;-webkit-user-select:text;user-select:text}
+.inp[hidden]{display:none}.inp:focus-visible{outline:2px solid var(--ink);outline-offset:2px}
+.ferr{min-height:20px;margin:6px 0 0;color:var(--bad);font:500 14px Figtree,sans-serif}
+.fields{display:grid;gap:6px;margin:12px 0 4px}.fields[hidden]{display:none}.two{display:grid;grid-template-columns:1fr 1fr;gap:8px}
+.sheet{max-height:92dvh;overflow-y:auto;overscroll-behavior:contain}
+dialog{width:calc(100% - 32px);max-width:420px;padding:20px;border:1px solid var(--ink);border-radius:8px;background:var(--paper);color:var(--ink);font-family:"EB Garamond",serif}
+dialog::backdrop{background:rgba(20,17,15,.55)}dialog h2{font:italic 500 28px "EB Garamond",serif;margin:0 0 12px}
+dialog .acts{margin-top:10px}#ds-img{display:block;width:100%;max-width:260px;aspect-ratio:1;margin:0 auto;object-fit:contain;background:var(--tint1);border-radius:8px}
+.toast.act{display:flex;align-items:center;gap:14px}.toast.act.on{pointer-events:auto}.tbtn{min-height:44px;padding:0 8px;background:none;border:0;color:var(--paper);font:700 15px Figtree,sans-serif;text-decoration:underline}
+
+/* texto */
+.ctl{flex:0 1 auto;min-height:0;overflow-y:auto;overscroll-behavior:contain}.trow{display:flex;gap:8px}.trow .inp{flex:1;min-width:0}.trow .btn{padding:0 14px}
+#textCtl[hidden],#cropCtl[hidden]{display:none}.seg .btn{border-radius:6px}
+
+/* ajustes */
+.set{margin:0 0 28px;padding:0;border:0}.set legend,.set h3{padding:0;margin:0 0 8px}
+.row-sw{display:flex;align-items:center;justify-content:space-between;gap:12px;min-height:56px;font:500 16px Figtree,sans-serif}
+.row-sw input{width:28px;height:28px;accent-color:var(--vinho)}
+
+/* marca: selo κ (o ícone do app em miniatura) + nome */
+.lockup{display:flex;align-items:center;gap:10px}
+.badge-k{display:grid;place-items:center;width:36px;height:36px;border-radius:10px;background:var(--vinho);color:var(--paper);font:italic 400 30px/1 "EB Garamond",Georgia,serif;padding-bottom:2px}
+.wm{font:italic 500 32px/1 "EB Garamond",Georgia,serif;color:var(--ink)}

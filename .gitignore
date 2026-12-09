@@ -1,0 +1,41 @@
+# Dependências e saída de build
+node_modules/
+_site/
+
+# Gerados por `npm run fonts` (a partir de @fontsource)
+src/assets/fonts/
+src/assets/css/fonts.css
+scripts/.fonts/
+
+# Android: arquivos locais, de IDE e de build
+android/.gradle/
+android/.idea/
+android/.kotlin/
+android/build/
+android/app/build/
+android/local.properties
+android/capacitor-cordova-android-plugins/
+*.iml
+
+# Android: gerados pelo `cap sync` a partir do site
+android/app/src/main/assets/public/
+android/app/src/main/assets/capacitor.config.json
+android/app/src/main/assets/capacitor.plugins.json
+android/app/src/main/res/xml/config.xml
+
+# Assinatura: NUNCA versionar chaves nem senhas
+*.jks
+*.keystore
+keystore.properties
+google-services.json
+
+# Binários e logs
+*.apk
+*.aab
+*.log
+
+# Sistema e editores
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/

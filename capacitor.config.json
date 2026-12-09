@@ -1,0 +1,7 @@
+{
+  "appId": "app.katapegma.kata",
+  "appName": "Kata",
+  "webDir": "_site",
+  "backgroundColor": "#F6F1E6",
+  "android": { "allowMixedContent": false }
+}

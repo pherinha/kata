@@ -1,0 +1,19 @@
+<dialog id="dlgName" aria-labelledby="dn-t">
+  <h2 id="dn-t">Novo relicário</h2>
+  <label class="lbl" for="dn-in">Nome</label>
+  <input id="dn-in" class="inp" maxlength="40" autocomplete="off">
+  <p id="dn-err" class="ferr" role="alert"></p>
+  <div class="acts"><button class="btn pink" id="dn-ok" type="button">Salvar</button><button class="btn ghost" id="dn-cancel" type="button">Cancelar</button></div>
+</dialog>
+<dialog id="dlgSt" aria-labelledby="ds-t">
+  <h2 id="ds-t">Figurinha</h2>
+  <img id="ds-img" alt="Figurinha ampliada" width="512" height="512">
+  <p class="meta" id="ds-meta" style="margin:10px 0 14px"></p>
+  <div class="acts">
+    <button class="btn silver" id="ds-tray" type="button">Usar como ícone do relicário</button>
+    <div class="two"><button class="btn ghost" id="ds-left" type="button">Mover para trás</button><button class="btn ghost" id="ds-right" type="button">Mover para frente</button></div>
+    <button class="btn ghost" id="ds-dl" type="button">Baixar .webp</button>
+    <button class="btn ghost" id="ds-rm" type="button">Remover</button>
+    <button class="btn pink" id="ds-close" type="button">Fechar</button>
+  </div>
+</dialog>

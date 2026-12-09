@@ -1,0 +1,40 @@
+<section class="view" id="editor" aria-labelledby="h-ed" hidden>
+  <header class="bar-top" id="edHead">
+    <a class="ib" href="#home" aria-label="Fechar editor"><svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"><path d="M6 6l12 12M18 6 6 18"/></svg></a>
+    <h2 id="h-ed" class="sr">Editor de figurinha</h2>
+    <button class="btn pink" id="cravar">Cravar</button>
+  </header>
+  <div class="stage" id="stage">
+    <div id="stagehost" tabindex="0" role="application" aria-label="Área de edição. Arraste a foto, use as setas para mover, mais e menos para ampliar, colchetes para girar."></div>
+    <div class="empty" id="empty"><p>Escolha a foto que você quer recortar.</p><button class="btn pink" id="pick" type="button">Escolher foto</button><button class="btn silver" id="resume" type="button" hidden>Retomar rascunho</button></div>
+    <input type="file" id="file" accept="image/*" hidden>
+  </div>
+  <div class="ctl" id="edTools"><div id="cropCtl">
+    <span class="lbl" id="l-shape">Moldura</span>
+    <div class="seg" role="radiogroup" aria-labelledby="l-shape">
+      <label><input type="radio" name="shape" value="square" checked><span>Quadrada</span></label>
+      <label><input type="radio" name="shape" value="circle"><span>Círculo</span></label>
+      <label><input type="radio" name="shape" value="free"><span>Livre</span></label>
+    </div>
+    <label class="lbl" for="size" style="margin-top:10px">Tamanho da moldura</label>
+    <input type="range" id="size" min="30" max="95" value="70">
+    <div id="outlineRow" hidden><label class="lbl" for="outline">Borda de adesivo</label><input type="range" id="outline" min="0" max="24" value="0"></div></div>
+    <div id="textCtl" hidden>
+      <label class="lbl" for="txt">Texto da figurinha</label>
+      <div class="trow"><input id="txt" class="inp" maxlength="40" autocomplete="off" placeholder="Toque em Adicionar texto" disabled><button class="btn pink" id="tAdd" type="button">Adicionar texto</button></div>
+      <div class="seg" role="radiogroup" aria-label="Estilo do texto" style="margin-top:8px">
+        <label><input type="radio" name="tstyle" value="light" checked><span>Claro</span></label>
+        <label><input type="radio" name="tstyle" value="dark"><span>Escuro</span></label>
+        <button class="btn ghost" id="tDel" type="button" style="flex:1" disabled>Remover</button>
+      </div>
+      <label class="lbl" for="tsize" style="margin:6px 0 0;display:block">Tamanho do texto</label><input type="range" id="tsize" min="4" max="40" value="12" disabled>
+    
+  </div>
+  <nav class="dock" aria-label="Ferramentas">
+    <button class="tool" id="tCorte" aria-pressed="true"><svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M7 3v14h14M3 7h14v14"/></svg> Corte</button>
+    <button class="tool" id="tBorda" aria-pressed="false"><svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><rect x="4" y="4" width="16" height="16" rx="5"/><rect x="8.5" y="8.5" width="7" height="7" rx="2"/></svg> Borda</button>
+    <button class="tool" id="tTexto" aria-pressed="false"><svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M5 19 12 5l7 14M8 14h8"/></svg> Texto</button>
+    <button class="tool" id="undo" disabled><svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M9 8 4 13l5 5M4 13h9a6 6 0 0 1 6 6"/></svg> Desfazer</button>
+    <button class="tool" id="redo" disabled><svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M15 8l5 5-5 5M20 13h-9a6 6 0 0 0-6 6"/></svg> Refazer</button>
+  </nav>
+</section>
