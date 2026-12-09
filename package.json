@@ -20,7 +20,7 @@
   "devDependencies": {
     "@11ty/eleventy": "^3.0.0",
     "@capacitor/assets": "^4.0.0",
-    "@capacitor/cli": "^8.6.3",
+    "@capacitor/cli": "^9.1.0",
     "@fontsource/eb-garamond": "^5.1.0",
     "@fontsource/figtree": "^5.1.0",
     "esbuild": "^0.24.0"
